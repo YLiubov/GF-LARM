@@ -84,6 +84,12 @@ h3 {
     font-weight: 100;
 }
 
+@media screen and (min-width: 1024px) {
+    body {
+        padding: 0.5rem 3rem;
+    }
+}
+
 /* ---------- ABOUT SECTION ---------- */
 #about {
     display: flex;
@@ -97,6 +103,12 @@ h3 {
 
 h1 {
     font-weight: 300;
+}
+
+.about-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
 }
 
     /* Карточки с информацией */
@@ -167,7 +179,62 @@ h1 {
 
     /* DESKTOP (от 1024px) */
 @media screen and (min-width: 1024px) {
-    
+    .about-cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    #about article {
+        flex-direction: column;
+        /* сохраняем вертикальную структуру */
+    }
+
+    #about article img {
+        max-width: 100%;
+    }
+}
+
+/* ---------- CLIENTS SECTION ---------- */
+
+#clients {
+    padding: 2rem 1rem;
+    background-color: var(--white);
+    text-align: center;
+}
+
+#clients h1 {
+    margin-bottom: 2rem;
+    color: var(--red-d);
+    font-weight: 300;
+}
+
+.client-logos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    justify-items: center;
+    align-items: center;
+}
+
+.client-logos li img {
+    max-width: 100%;
+    height: auto;
+    max-height: 80px;
+    object-fit: contain;
+}
+
+/* Tablet: 3 колонки */
+@media screen and (min-width: 768px) {
+    .client-logos {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Desktop: 4 колонки */
+@media screen and (min-width: 1024px) {
+    .client-logos {
+        grid-template-columns: repeat(4, 1fr);
+    }
 }
 
     /* FOOTER */
